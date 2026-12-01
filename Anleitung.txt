@@ -1,0 +1,3 @@
+Alle Dateien entpacken und in ein GitHub-Repository hochladen. Unter Settings > Pages den Branch main und root auswählen. Fotos bleiben im Browserspeicher; beim Löschen der Websitedaten gehen sie verloren. Testmodus ist getrennt. Aufgaben werden aus Monatsstil und Tagesmotiv kombiniert.
+
+Version 2: Sechs Designs, Auswahl auf Startseite und Tagesansicht. Die Auswahl wird lokal gespeichert. Das Installationssymbol ist neutral. Fotos bleiben bei Updates unter derselben Webadresse im selben Browser erhalten, sofern die Websitedaten nicht gelöscht werden.
